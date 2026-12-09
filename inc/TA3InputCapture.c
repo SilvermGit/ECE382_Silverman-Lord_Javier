@@ -131,7 +131,7 @@ void TA3_N_IRQHandler(void){
     // write this as part of lab 16
     // Acknowledge the interrupt and clear the flag
 	TIMER_A3->CCTL[1] &= ~0x0001;
-								 
+
     // Call the user function with the timer value
 	(*CaptureTask1)(TIMER_A3->CCR[1]);
 }
